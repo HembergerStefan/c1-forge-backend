@@ -1,0 +1,6 @@
+@C1ForgeBackend.Api_HostAddress = http://localhost:5174
+
+GET {{C1ForgeBackend.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

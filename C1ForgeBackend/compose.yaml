@@ -1,0 +1,7 @@
+﻿services:
+  c1forgebackend.api:
+    image: c1forgebackend.api
+    build:
+      context: .
+      dockerfile: C1ForgeBackend.Api/Dockerfile
+

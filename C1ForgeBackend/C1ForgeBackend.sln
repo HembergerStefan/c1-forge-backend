@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1ForgeBackend.Api", "C1ForgeBackend.Api\C1ForgeBackend.Api.csproj", "{9C404AA6-1E91-45A7-819F-941F639C3586}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8FA9FCAF-F1F1-4B64-A5E4-A4B38A751DE8}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C404AA6-1E91-45A7-819F-941F639C3586}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C404AA6-1E91-45A7-819F-941F639C3586}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C404AA6-1E91-45A7-819F-941F639C3586}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C404AA6-1E91-45A7-819F-941F639C3586}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
